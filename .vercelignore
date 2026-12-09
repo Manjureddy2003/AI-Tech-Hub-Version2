@@ -1,0 +1,9 @@
+backend/
+.env*
+.visual-check/
+.venv/
+*.log
+.pytest_cache/
+__pycache__/
+*.pyc
+mentor_lab.db

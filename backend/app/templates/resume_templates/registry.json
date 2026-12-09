@@ -1,0 +1,81 @@
+{
+  "templates": [
+    {
+      "id": "classic-ats",
+      "name": "Classic ATS",
+      "engine": "latex",
+      "template_root": "latex/classic_ats",
+      "entrypoint": "main.tex.j2",
+      "ats_level": "high",
+      "best_for": ["freshers", "general software roles", "backend", "frontend"],
+      "output_formats": ["pdf", "tex"],
+      "default_section_order": ["summary", "skills", "experience", "projects", "education", "certifications", "custom_sections"]
+    },
+    {
+      "id": "modern-ats-latex",
+      "name": "Modern ATS LaTeX",
+      "engine": "latex",
+      "template_root": "latex/modern_ats",
+      "entrypoint": "main.tex.j2",
+      "ats_level": "high",
+      "best_for": ["software engineers", "AI engineers", "data roles"],
+      "output_formats": ["pdf", "tex"],
+      "default_section_order": ["summary", "skills", "projects", "experience", "education", "certifications", "custom_sections"]
+    },
+    {
+      "id": "fresher-project-first",
+      "name": "Fresher Project First",
+      "engine": "latex",
+      "template_root": "latex/fresher_project_first",
+      "entrypoint": "main.tex.j2",
+      "ats_level": "high",
+      "best_for": ["students", "freshers", "internships"],
+      "output_formats": ["pdf", "tex"],
+      "default_section_order": ["summary", "skills", "projects", "education", "certifications", "experience", "custom_sections"]
+    },
+    {
+      "id": "experienced-impact",
+      "name": "Experienced Impact",
+      "engine": "docx",
+      "template_root": "docx",
+      "entrypoint": "experienced_impact.docx",
+      "ats_level": "high",
+      "best_for": ["experienced developers", "senior engineers"],
+      "output_formats": ["docx", "pdf"],
+      "default_section_order": ["summary", "skills", "experience", "projects", "education", "certifications", "custom_sections"]
+    },
+    {
+      "id": "academic-cv",
+      "name": "Academic CV",
+      "engine": "latex",
+      "template_root": "latex/academic_cv",
+      "entrypoint": "main.tex.j2",
+      "ats_level": "medium",
+      "best_for": ["research", "MS", "PhD", "academic"],
+      "output_formats": ["pdf", "tex"],
+      "default_section_order": ["summary", "education", "projects", "publications", "experience", "skills", "certifications", "custom_sections"]
+    },
+    {
+      "id": "fresher-ats-latex",
+      "name": "Fresher ATS LaTeX",
+      "engine": "latex",
+      "template_root": "latex/fresher_ats",
+      "entrypoint": "main.tex.j2",
+      "ats_level": "high",
+      "best_for": ["freshers", "students", "internships"],
+      "output_formats": ["pdf", "tex"],
+      "default_section_order": ["summary", "skills", "projects", "education", "certifications", "experience", "custom_sections"]
+    },
+    {
+      "id": "experienced-impact-latex",
+      "name": "Experienced Impact LaTeX",
+      "engine": "latex",
+      "template_root": "latex/experienced_impact",
+      "entrypoint": "main.tex.j2",
+      "ats_level": "high",
+      "best_for": ["experienced developers", "senior engineers", "product companies"],
+      "output_formats": ["pdf", "tex"],
+      "default_section_order": ["summary", "skills", "experience", "projects", "education", "certifications", "custom_sections"]
+    }
+  ]
+}

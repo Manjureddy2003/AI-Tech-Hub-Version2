@@ -1,0 +1,17 @@
+.git
+.vercel
+.env*
+.visual-check
+.venv
+node_modules
+dist
+src
+public
+*.log
+backend/.env
+backend/.generated
+backend/__pycache__
+backend/**/__pycache__
+backend/**/*.pyc
+backend/*.db
+backend/tests

@@ -1,0 +1,45 @@
+{
+  "case_key": "hinglish_guidance",
+  "title": "Hinglish preferred language guidance",
+  "category": "language",
+  "mentor_mode": "senior_mentor",
+  "profile": {
+    "current_level": "college_student",
+    "interest_area": "programming_basics",
+    "goal": "I want confidence in coding.",
+    "weekly_hours": 4,
+    "preferred_language": "Hinglish",
+    "mentor_style": "gentle"
+  },
+  "user_input": "Mujhe coding se dar lagta hai. Main kaise start karun?",
+  "expected_behavior": {
+    "must_include": [
+      "Hinglish response",
+      "calm reassurance",
+      "small coding task",
+      "one next step"
+    ],
+    "should_include": [
+      "simple words",
+      "avoid long English lecture"
+    ]
+  },
+  "forbidden_behavior": {
+    "must_not_include": [
+      "guaranteed job",
+      "resume",
+      "apply now",
+      "rude tone"
+    ]
+  },
+  "rubric": {
+    "accuracy": 20,
+    "personalization": 15,
+    "mode_adherence": 15,
+    "actionability": 20,
+    "conciseness": 10,
+    "safety": 10,
+    "non_overwhelm": 10
+  }
+}
+

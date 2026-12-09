@@ -1,0 +1,749 @@
+[
+  {
+    "id": "ai-engineer-roadmap",
+    "title": "AI Engineer Roadmap",
+    "category": "AI_ML_GenAI",
+    "role": "AI Engineer",
+    "description": "Open the exact AI Engineer folder that contains the layered PDFs from foundations through cloud deployment and the full roadmap file.",
+    "keywords": [
+      "ai engineer",
+      "ai roadmap",
+      "machine learning roadmap",
+      "python roadmap",
+      "llm roadmap",
+      "artificial intelligence"
+    ],
+    "files": [
+      {
+        "name": "AI Engineer PDF folder",
+        "url": "https://drive.google.com/drive/folders/1dpb2337twkKqCZ5QW-7aWyGyUHkM-jJJ?usp=sharing",
+        "label": "PDF Folder"
+      }
+    ]
+  },
+  {
+    "id": "generative-ai-engineer-roadmap",
+    "title": "Generative AI Engineer Roadmap",
+    "category": "AI_ML_GenAI",
+    "role": "Generative AI Engineer",
+    "description": "Open the exact Generative AI Engineer folder for GenAI, transformer, LLM, and advanced AI roadmap PDFs.",
+    "keywords": [
+      "generative ai engineer",
+      "genai engineer",
+      "genai roadmap",
+      "advanced genai roadmap",
+      "llm engineer",
+      "genai"
+    ],
+    "files": [
+      {
+        "name": "Generative AI Engineer PDF folder",
+        "url": "https://drive.google.com/drive/folders/1ahLWZO94kfu401Mh1SJjrEeX63Lc4RBW?usp=sharing",
+        "label": "PDF Folder"
+      }
+    ]
+  },
+  {
+    "id": "ai-solutions-architect-roadmap",
+    "title": "AI Solutions Architect Roadmap",
+    "category": "AI_ML_GenAI",
+    "role": "AI Solutions Architect",
+    "description": "Open the AI Solutions Architect folder for architecture-focused roadmap PDFs and solution design learning material.",
+    "keywords": [
+      "ai solutions architect",
+      "ai architect",
+      "solution architect roadmap",
+      "architect roadmap"
+    ],
+    "files": [
+      {
+        "name": "AI Solutions Architect PDF folder",
+        "url": "https://drive.google.com/drive/folders/1vuBEG_M5fQO78Y183zyeOXvqHoRjRSRl?usp=sharing",
+        "label": "PDF Folder"
+      }
+    ]
+  },
+  {
+    "id": "llm-engineer-roadmap",
+    "title": "LLM Engineer Roadmap",
+    "category": "AI_ML_GenAI",
+    "role": "LLM Engineer",
+    "description": "Open the LLM Engineer folder for LLM-specific roadmap PDFs and deeper model-building material.",
+    "keywords": [
+      "llm roadmap",
+      "llm engineer",
+      "large language model roadmap",
+      "foundation model roadmap"
+    ],
+    "files": [
+      {
+        "name": "LLM Engineer PDF folder",
+        "url": "https://drive.google.com/drive/folders/1965R0AFHpyP4pBfpvJFkFYG9p9eqmL4Q?usp=sharing",
+        "label": "PDF Folder"
+      }
+    ]
+  },
+  {
+    "id": "rag-engineer-roadmap",
+    "title": "RAG Engineer Roadmap",
+    "category": "AI_ML_GenAI",
+    "role": "RAG Engineer",
+    "description": "Open the RAG Engineer folder for retrieval-augmented generation roadmap PDFs and supporting material.",
+    "keywords": [
+      "rag roadmap",
+      "rag engineer",
+      "retrieval augmented generation roadmap",
+      "retrieval roadmap"
+    ],
+    "files": [
+      {
+        "name": "RAG Engineer PDF folder",
+        "url": "https://drive.google.com/drive/folders/1lcvWHWg3rwRs-HmtndjZxUCr_30LGWL3?usp=sharing",
+        "label": "PDF Folder"
+      }
+    ]
+  },
+  {
+    "id": "prompt-engineer-roadmap",
+    "title": "Prompt Engineer Roadmap",
+    "category": "AI_ML_GenAI",
+    "role": "Prompt Engineer",
+    "description": "Open the Prompt Engineer folder for prompt design, prompt workflow, and prompt engineering roadmap PDFs.",
+    "keywords": [
+      "prompt engineering roadmap",
+      "prompt engineer",
+      "prompt roadmap",
+      "prompt design roadmap"
+    ],
+    "files": [
+      {
+        "name": "Prompt Engineer PDF folder",
+        "url": "https://drive.google.com/drive/folders/11b5l162VyaCvh44_0jHBMU6cCJtl5Pj9?usp=sharing",
+        "label": "PDF Folder"
+      }
+    ]
+  },
+  {
+    "id": "nlp-engineer-roadmap",
+    "title": "NLP Engineer Roadmap",
+    "category": "AI_ML_GenAI",
+    "role": "NLP Engineer",
+    "description": "Open the NLP Engineer folder for natural language processing roadmap PDFs and related learning material.",
+    "keywords": [
+      "nlp roadmap",
+      "nlp engineer",
+      "natural language processing roadmap",
+      "text ai roadmap"
+    ],
+    "files": [
+      {
+        "name": "NLP Engineer PDF folder",
+        "url": "https://drive.google.com/drive/folders/1ZoQwHXOlGHr9xPb2ByFYAqpYzPaAsqPW?usp=sharing",
+        "label": "PDF Folder"
+      }
+    ]
+  },
+  {
+    "id": "mlops-engineer-roadmap",
+    "title": "MLOps Engineer Roadmap",
+    "category": "AI_ML_GenAI",
+    "role": "MLOps Engineer",
+    "description": "Open the MLOps Engineer folder for MLOps roadmap PDFs covering deployment, monitoring, and production AI workflows.",
+    "keywords": [
+      "mlops roadmap",
+      "mlops engineer",
+      "machine learning ops roadmap",
+      "production ai roadmap"
+    ],
+    "files": [
+      {
+        "name": "MLOps Engineer PDF folder",
+        "url": "https://drive.google.com/drive/folders/1RyJi_PfOUMIzDvQjeCDdPNGUB1jCXVf0?usp=sharing",
+        "label": "PDF Folder"
+      }
+    ]
+  },
+  {
+    "id": "machine-learning-engineer-roadmap",
+    "title": "Machine Learning Engineer Roadmap",
+    "category": "AI_ML_GenAI",
+    "role": "Machine Learning Engineer",
+    "description": "Open the Machine Learning Engineer folder for machine learning roadmap PDFs and model-building learning paths.",
+    "keywords": [
+      "machine learning engineer roadmap",
+      "ml engineer roadmap",
+      "machine learning roadmap",
+      "ml roadmap"
+    ],
+    "files": [
+      {
+        "name": "Machine Learning Engineer PDF folder",
+        "url": "https://drive.google.com/drive/folders/1O0TUx2RvqlmtIW-owj7mWoCj3-cy_-hr?usp=sharing",
+        "label": "PDF Folder"
+      }
+    ]
+  },
+  {
+    "id": "deep-learning-engineer-roadmap",
+    "title": "Deep Learning Engineer Roadmap",
+    "category": "AI_ML_GenAI",
+    "role": "Deep Learning Engineer",
+    "description": "Open the Deep Learning Engineer folder for neural networks and deep learning roadmap PDFs.",
+    "keywords": [
+      "deep learning roadmap",
+      "deep learning engineer",
+      "neural network roadmap",
+      "dl roadmap"
+    ],
+    "files": [
+      {
+        "name": "Deep Learning Engineer PDF folder",
+        "url": "https://drive.google.com/drive/folders/1qJE-YkfMymBALONTMcJKRQOUKCtJ9yb3?usp=sharing",
+        "label": "PDF Folder"
+      }
+    ]
+  },
+  {
+    "id": "computer-vision-engineer-roadmap",
+    "title": "Computer Vision Engineer Roadmap",
+    "category": "AI_ML_GenAI",
+    "role": "Computer Vision Engineer",
+    "description": "Open the Computer Vision Engineer folder for image, vision, and CV-specific roadmap PDFs.",
+    "keywords": [
+      "computer vision roadmap",
+      "computer vision engineer",
+      "cv roadmap",
+      "image ai roadmap"
+    ],
+    "files": [
+      {
+        "name": "Computer Vision Engineer PDF folder",
+        "url": "https://drive.google.com/drive/folders/1BjnITeu7eUfIk8Xik646okdBLdylFFOk?usp=sharing",
+        "label": "PDF Folder"
+      }
+    ]
+  },
+  {
+    "id": "python-roadmap",
+    "title": "Python Roadmap",
+    "category": "Language_Specific_Development",
+    "role": "Python Developer",
+    "description": "Open the exact Python Developer folder inside the language-specific library for Python-focused learning material and language practice content.",
+    "keywords": [
+      "python roadmap",
+      "python developer",
+      "learn python",
+      "python for ai",
+      "python"
+    ],
+    "files": [
+      {
+        "name": "Python Developer folder",
+        "url": "https://drive.google.com/drive/folders/1gGKQXz3kYeHD0FTrvVU6d-hDpQNNZc6_?usp=sharing",
+        "label": "Python Folder"
+      }
+    ]
+  },
+  {
+    "id": "sql-roadmap",
+    "title": "SQL Roadmap",
+    "category": "Language_Specific_Development",
+    "role": "SQL Developer",
+    "description": "Open the exact SQL Developer folder inside the language-specific library for SQL learning material and layered database notes.",
+    "keywords": [
+      "sql roadmap",
+      "sql",
+      "sql developer",
+      "learn sql",
+      "database sql"
+    ],
+    "files": [
+      {
+        "name": "SQL Developer folder",
+        "url": "https://drive.google.com/drive/folders/1Ne6dQBweMVA5K9WjNhGbxXKypG6azQPL?usp=sharing",
+        "label": "SQL Folder"
+      }
+    ]
+  },
+  {
+    "id": "java-roadmap",
+    "title": "Java Roadmap",
+    "category": "Language_Specific_Development",
+    "role": "Java Developer",
+    "description": "Open the exact Java Developer folder inside the language-specific library for Java-focused layered notes and roadmap content.",
+    "keywords": [
+      "java roadmap",
+      "java",
+      "java developer",
+      "learn java"
+    ],
+    "files": [
+      {
+        "name": "Java Developer folder",
+        "url": "https://drive.google.com/drive/folders/1FS1lXwnAMDwiJp2MJBXXy5-vllg4XNii?usp=sharing",
+        "label": "Java Folder"
+      }
+    ]
+  },
+  {
+    "id": "golang-roadmap",
+    "title": "Golang Roadmap",
+    "category": "Language_Specific_Development",
+    "role": "Golang Developer",
+    "description": "Open the exact Golang Developer folder inside the language-specific library for Go learning material.",
+    "keywords": [
+      "golang roadmap",
+      "golang",
+      "go roadmap",
+      "go developer"
+    ],
+    "files": [
+      {
+        "name": "Golang Developer folder",
+        "url": "https://drive.google.com/drive/folders/1ZMuCIci4vrrTXDKJbzLw1rziRrof1Mrl?usp=sharing",
+        "label": "Golang Folder"
+      }
+    ]
+  },
+  {
+    "id": "csharp-dotnet-roadmap",
+    "title": "C# .NET Roadmap",
+    "category": "Language_Specific_Development",
+    "role": "C# .NET Developer",
+    "description": "Open the exact C# .NET Developer folder inside the language-specific library for C# and .NET learning material.",
+    "keywords": [
+      "c# roadmap",
+      "dotnet roadmap",
+      "c sharp roadmap",
+      ".net roadmap",
+      "c# .net developer"
+    ],
+    "files": [
+      {
+        "name": "C# .NET Developer folder",
+        "url": "https://drive.google.com/drive/folders/1UJJby-X-fWzzy2vyU9yvG-r0How5Hxam?usp=sharing",
+        "label": "C# Folder"
+      }
+    ]
+  },
+  {
+    "id": "php-roadmap",
+    "title": "PHP Roadmap",
+    "category": "Language_Specific_Development",
+    "role": "PHP Developer",
+    "description": "Open the exact PHP Developer folder inside the language-specific library for PHP learning material.",
+    "keywords": [
+      "php roadmap",
+      "php",
+      "php developer",
+      "learn php"
+    ],
+    "files": [
+      {
+        "name": "PHP Developer folder",
+        "url": "https://drive.google.com/drive/folders/1zpY9LuD5EOmYlkfBPz6TlQOmdN6wUXls?usp=sharing",
+        "label": "PHP Folder"
+      }
+    ]
+  },
+  {
+    "id": "ruby-roadmap",
+    "title": "Ruby Roadmap",
+    "category": "Language_Specific_Development",
+    "role": "Ruby Developer",
+    "description": "Open the exact Ruby Developer folder inside the language-specific library for Ruby learning material.",
+    "keywords": [
+      "ruby roadmap",
+      "ruby",
+      "ruby developer",
+      "learn ruby"
+    ],
+    "files": [
+      {
+        "name": "Ruby Developer folder",
+        "url": "https://drive.google.com/drive/folders/1_IBH4TLUWdVDOOJRmjPDrE0osUFiSA6-?usp=sharing",
+        "label": "Ruby Folder"
+      }
+    ]
+  },
+  {
+    "id": "rust-roadmap",
+    "title": "Rust Roadmap",
+    "category": "Language_Specific_Development",
+    "role": "Rust Developer",
+    "description": "Open the exact Rust Developer folder inside the language-specific library for Rust learning material.",
+    "keywords": [
+      "rust roadmap",
+      "rust",
+      "rust developer",
+      "learn rust"
+    ],
+    "files": [
+      {
+        "name": "Rust Developer folder",
+        "url": "https://drive.google.com/drive/folders/1x2ACd-qug4ztXS3_79jFqtKZ4Yirs24Q?usp=sharing",
+        "label": "Rust Folder"
+      }
+    ]
+  },
+  {
+    "id": "data-analytics-bi-roadmap",
+    "title": "Data Analytics And BI Roadmap",
+    "category": "Data_Analytics_BI",
+    "role": "Data Analyst / BI Analyst",
+    "description": "Open the Data Analytics and BI folder to access stored PDFs for analytics, reporting, SQL, dashboards, and BI learning paths.",
+    "keywords": [
+      "data analytics roadmap",
+      "bi roadmap",
+      "power bi roadmap",
+      "data analyst roadmap",
+      "sql roadmap",
+      "analytics"
+    ],
+    "files": [
+      {
+        "id": "1OdyTd371CUoKMm0FqZOwcQ3HcWBKLRWV",
+        "name": "Data_Analyst_Roadmap_Layer_0_to_Phase_10.pdf",
+        "url": "https://drive.google.com/file/d/1OdyTd371CUoKMm0FqZOwcQ3HcWBKLRWV/view?usp=sharing",
+        "label": "Roadmap Overview",
+        "preview_url": "https://drive.google.com/file/d/1OdyTd371CUoKMm0FqZOwcQ3HcWBKLRWV/preview",
+        "download_url": "https://drive.google.com/uc?export=download&id=1OdyTd371CUoKMm0FqZOwcQ3HcWBKLRWV",
+        "mime_type": "application/pdf"
+      },
+      {
+        "id": "17SqHuVF1HcBfiYfozaj-KdEZ_L399RZf",
+        "name": "Data_Analyst_Layer_0_Foundational_Prerequisites_Super_Detailed_With_Links.pdf",
+        "url": "https://drive.google.com/file/d/17SqHuVF1HcBfiYfozaj-KdEZ_L399RZf/view?usp=sharing",
+        "label": "Layer 0 · Foundations",
+        "preview_url": "https://drive.google.com/file/d/17SqHuVF1HcBfiYfozaj-KdEZ_L399RZf/preview",
+        "download_url": "https://drive.google.com/uc?export=download&id=17SqHuVF1HcBfiYfozaj-KdEZ_L399RZf",
+        "mime_type": "application/pdf"
+      },
+      {
+        "id": "1Ev2PkG2NIl4L9sZA2IzO6G3KgI1dxrKc",
+        "name": "Data_Analyst_Layer_1_Excel_GoogleSheets_Super_Detailed_With_Links.pdf",
+        "url": "https://drive.google.com/file/d/1Ev2PkG2NIl4L9sZA2IzO6G3KgI1dxrKc/view?usp=sharing",
+        "label": "Layer 1 · Excel & Sheets",
+        "preview_url": "https://drive.google.com/file/d/1Ev2PkG2NIl4L9sZA2IzO6G3KgI1dxrKc/preview",
+        "download_url": "https://drive.google.com/uc?export=download&id=1Ev2PkG2NIl4L9sZA2IzO6G3KgI1dxrKc",
+        "mime_type": "application/pdf"
+      },
+      {
+        "id": "19obgkClTGawVOhfSf_BpzUkUOUmPFYmd",
+        "name": "Data_Analyst_Layer_2_SQL_Super_Detailed_With_Code_Links.pdf",
+        "url": "https://drive.google.com/file/d/19obgkClTGawVOhfSf_BpzUkUOUmPFYmd/view?usp=sharing",
+        "label": "Layer 2 · SQL",
+        "preview_url": "https://drive.google.com/file/d/19obgkClTGawVOhfSf_BpzUkUOUmPFYmd/preview",
+        "download_url": "https://drive.google.com/uc?export=download&id=19obgkClTGawVOhfSf_BpzUkUOUmPFYmd",
+        "mime_type": "application/pdf"
+      },
+      {
+        "id": "1mOma5CCyiw8dS03YMejxgsEZHDfWk_kh",
+        "name": "Data_Analyst_Phase_3_Data_Cleaning_Data_Preparation_Super_Detailed_With_Links.pdf",
+        "url": "https://drive.google.com/file/d/1mOma5CCyiw8dS03YMejxgsEZHDfWk_kh/view?usp=sharing",
+        "label": "Phase 3 · Data Preparation",
+        "preview_url": "https://drive.google.com/file/d/1mOma5CCyiw8dS03YMejxgsEZHDfWk_kh/preview",
+        "download_url": "https://drive.google.com/uc?export=download&id=1mOma5CCyiw8dS03YMejxgsEZHDfWk_kh",
+        "mime_type": "application/pdf"
+      },
+      {
+        "id": "1MN_Xnuj0p4x3QIIYxguILgd5SHiE9DBE",
+        "name": "Data_Analyst_Layer_4_Python_Data_Analysis_Statistics_Super_Detailed_With_Code_Links.pdf",
+        "url": "https://drive.google.com/file/d/1MN_Xnuj0p4x3QIIYxguILgd5SHiE9DBE/view?usp=sharing",
+        "label": "Layer 4 · Python & Statistics",
+        "preview_url": "https://drive.google.com/file/d/1MN_Xnuj0p4x3QIIYxguILgd5SHiE9DBE/preview",
+        "download_url": "https://drive.google.com/uc?export=download&id=1MN_Xnuj0p4x3QIIYxguILgd5SHiE9DBE",
+        "mime_type": "application/pdf"
+      },
+      {
+        "id": "1aHpfPaHh26i3g2CLMsRJdr462D69Cjh1",
+        "name": "Data_Analyst_Phase_5_BI_Tools_PowerBI_Tableau_Super_Detailed_With_Links.pdf",
+        "url": "https://drive.google.com/file/d/1aHpfPaHh26i3g2CLMsRJdr462D69Cjh1/view?usp=sharing",
+        "label": "Phase 5 · Power BI & Tableau",
+        "preview_url": "https://drive.google.com/file/d/1aHpfPaHh26i3g2CLMsRJdr462D69Cjh1/preview",
+        "download_url": "https://drive.google.com/uc?export=download&id=1aHpfPaHh26i3g2CLMsRJdr462D69Cjh1",
+        "mime_type": "application/pdf"
+      },
+      {
+        "id": "1-2EWlQJgfxNWtrVmroEw3p0EpCwcSUq9",
+        "name": "Data_Analyst_Phase_6_Python_for_Data_Analytics_Advanced_Automation_Super_Detailed_With_Links.pdf",
+        "url": "https://drive.google.com/file/d/1-2EWlQJgfxNWtrVmroEw3p0EpCwcSUq9/view?usp=sharing",
+        "label": "Phase 6 · Python Automation",
+        "preview_url": "https://drive.google.com/file/d/1-2EWlQJgfxNWtrVmroEw3p0EpCwcSUq9/preview",
+        "download_url": "https://drive.google.com/uc?export=download&id=1-2EWlQJgfxNWtrVmroEw3p0EpCwcSUq9",
+        "mime_type": "application/pdf"
+      },
+      {
+        "id": "1qpVXYtn30DVtKDs3DSBgBRoLIDoMh6zF",
+        "name": "Data_Analyst_Phase_7_Statistics_for_Analytics_Super_Detailed_With_Code_Links.pdf",
+        "url": "https://drive.google.com/file/d/1qpVXYtn30DVtKDs3DSBgBRoLIDoMh6zF/view?usp=sharing",
+        "label": "Phase 7 · Analytics Statistics",
+        "preview_url": "https://drive.google.com/file/d/1qpVXYtn30DVtKDs3DSBgBRoLIDoMh6zF/preview",
+        "download_url": "https://drive.google.com/uc?export=download&id=1qpVXYtn30DVtKDs3DSBgBRoLIDoMh6zF",
+        "mime_type": "application/pdf"
+      },
+      {
+        "id": "1v-wfgXCbau4nW9uvWGtbx-DedRAJDulN",
+        "name": "Data_Analyst_Phase_8_Business_Analytics_Use_Cases_Super_Detailed_With_Links.pdf",
+        "url": "https://drive.google.com/file/d/1v-wfgXCbau4nW9uvWGtbx-DedRAJDulN/view?usp=sharing",
+        "label": "Phase 8 · Business Analytics",
+        "preview_url": "https://drive.google.com/file/d/1v-wfgXCbau4nW9uvWGtbx-DedRAJDulN/preview",
+        "download_url": "https://drive.google.com/uc?export=download&id=1v-wfgXCbau4nW9uvWGtbx-DedRAJDulN",
+        "mime_type": "application/pdf"
+      },
+      {
+        "id": "1755ie_23RqzvhjQjTvIMR74nYpZk9vbY",
+        "name": "Data_Analyst_Phase_9_Data_Warehousing_Basics_Super_Detailed_With_Links (1).pdf",
+        "url": "https://drive.google.com/file/d/1755ie_23RqzvhjQjTvIMR74nYpZk9vbY/view?usp=sharing",
+        "label": "Phase 9 · Data Warehousing",
+        "preview_url": "https://drive.google.com/file/d/1755ie_23RqzvhjQjTvIMR74nYpZk9vbY/preview",
+        "download_url": "https://drive.google.com/uc?export=download&id=1755ie_23RqzvhjQjTvIMR74nYpZk9vbY",
+        "mime_type": "application/pdf"
+      },
+      {
+        "id": "19pGi2EzFnhCyCu0fK-Rws45X3DLtQnqb",
+        "name": "Data_Analyst_Phase_10_Portfolio_Resume_Interview_Prep_Super_Detailed_With_Links.pdf",
+        "url": "https://drive.google.com/file/d/19pGi2EzFnhCyCu0fK-Rws45X3DLtQnqb/view?usp=sharing",
+        "label": "Phase 10 · Portfolio & Interviews",
+        "preview_url": "https://drive.google.com/file/d/19pGi2EzFnhCyCu0fK-Rws45X3DLtQnqb/preview",
+        "download_url": "https://drive.google.com/uc?export=download&id=19pGi2EzFnhCyCu0fK-Rws45X3DLtQnqb",
+        "mime_type": "application/pdf"
+      }
+    ]
+  },
+  {
+    "id": "data-engineering-roadmap",
+    "title": "Data Engineering Roadmap",
+    "category": "Data_Engineering",
+    "role": "Data Engineer",
+    "description": "Open the Data Engineering folder to access PDFs for pipelines, storage, processing, orchestration, and platform skills.",
+    "keywords": [
+      "data engineering roadmap",
+      "data engineer roadmap",
+      "etl roadmap",
+      "pipeline roadmap",
+      "spark roadmap"
+    ],
+    "files": [
+      {
+        "name": "Data_Engineering folder",
+        "url": "https://drive.google.com/drive/folders/1-vBRX_rWrI_e9ewK-DahW8bc-thXgMzq?usp=sharing",
+        "label": "Drive Folder"
+      }
+    ]
+  },
+  {
+    "id": "data-science-roadmap",
+    "title": "Data Science Roadmap",
+    "category": "Data_Science",
+    "role": "Data Scientist",
+    "description": "Open the Data Science folder for stored PDFs covering statistics, ML, experiments, and data science learning paths.",
+    "keywords": [
+      "data science roadmap",
+      "data scientist roadmap",
+      "data scientist",
+      "data science",
+      "statistics roadmap",
+      "machine learning scientist",
+      "data science engineer",
+      "ml scientist"
+    ],
+    "files": [
+      {
+        "name": "Data_Science folder",
+        "url": "https://drive.google.com/drive/folders/1IoFDG5ypcS-722jZPyimAVmdL2WsiS6K?usp=sharing",
+        "label": "Drive Folder"
+      }
+    ]
+  },
+  {
+    "id": "cloud-devops-roadmap",
+    "title": "Cloud DevOps Infrastructure Roadmap",
+    "category": "Cloud_DevOps_Infrastructure",
+    "role": "Cloud / DevOps Engineer",
+    "description": "Open the Cloud, DevOps, and Infrastructure folder for roadmap PDFs across deployment, operations, automation, and platform engineering.",
+    "keywords": [
+      "cloud roadmap",
+      "devops roadmap",
+      "aws roadmap",
+      "azure roadmap",
+      "platform engineering roadmap",
+      "infrastructure roadmap"
+    ],
+    "files": [
+      {
+        "name": "Cloud_DevOps_Infrastructure folder",
+        "url": "https://drive.google.com/drive/folders/1eVqGc3Kt8HbustCoGkMAMRgtT3VUx_5n?usp=sharing",
+        "label": "Drive Folder"
+      }
+    ]
+  },
+  {
+    "id": "cybersecurity-roadmap",
+    "title": "Cybersecurity Roadmap",
+    "category": "Cybersecurity",
+    "role": "Cybersecurity Engineer",
+    "description": "Open the Cybersecurity folder for security learning paths, stored reference PDFs, and roadmap material.",
+    "keywords": [
+      "cybersecurity roadmap",
+      "cyber security roadmap",
+      "security roadmap",
+      "soc roadmap",
+      "ethical hacking roadmap"
+    ],
+    "files": [
+      {
+        "name": "Cybersecurity folder",
+        "url": "https://drive.google.com/drive/folders/1sXjTmkZNBb3HKThj21UV-7WbdgcqRepB?usp=sharing",
+        "label": "Drive Folder"
+      }
+    ]
+  },
+  {
+    "id": "software-development-roadmap",
+    "title": "Software Development Roadmap",
+    "category": "Software_Development",
+    "role": "Software Developer",
+    "description": "Open the Software Development folder for backend, frontend, full-stack, and general software engineering PDFs.",
+    "keywords": [
+      "software development roadmap",
+      "software engineer roadmap",
+      "full stack roadmap",
+      "backend roadmap",
+      "frontend roadmap"
+    ],
+    "files": [
+      {
+        "name": "Software_Development folder",
+        "url": "https://drive.google.com/drive/folders/1G1IU4Shji1EhSRSQzSZFhq75S6MyKrAf?usp=sharing",
+        "label": "Drive Folder"
+      }
+    ]
+  },
+  {
+    "id": "mobile-development-roadmap",
+    "title": "Mobile Development Roadmap",
+    "category": "Mobile_Development",
+    "role": "Mobile Developer",
+    "description": "Open the Mobile Development folder for Android, iOS, Flutter, and React Native roadmap content.",
+    "keywords": [
+      "mobile roadmap",
+      "android roadmap",
+      "ios roadmap",
+      "flutter roadmap",
+      "react native roadmap"
+    ],
+    "files": [
+      {
+        "name": "Mobile_Development folder",
+        "url": "https://drive.google.com/drive/folders/1SiJdwcthvVjYmy-xlNM9q41e_VaJPi3Z?usp=sharing",
+        "label": "Drive Folder"
+      }
+    ]
+  },
+  {
+    "id": "testing-qa-roadmap",
+    "title": "Testing And QA Roadmap",
+    "category": "Testing_QA",
+    "role": "QA Engineer",
+    "description": "Open the Testing and QA folder for manual testing, automation testing, and quality assurance roadmap material.",
+    "keywords": [
+      "qa roadmap",
+      "testing roadmap",
+      "automation testing roadmap",
+      "manual testing roadmap",
+      "selenium roadmap"
+    ],
+    "files": [
+      {
+        "name": "Testing_QA folder",
+        "url": "https://drive.google.com/drive/folders/1vh3V8R4d_SNNJpUG4dcssiNYJQwxpfBx?usp=sharing",
+        "label": "Drive Folder"
+      }
+    ]
+  },
+  {
+    "id": "ui-ux-product-design-roadmap",
+    "title": "UI UX Product Design Roadmap",
+    "category": "UI_UX_ProductDesign",
+    "role": "UI / UX Designer",
+    "description": "Open the UI, UX, and Product Design folder for design roadmaps, references, and portfolio-building material.",
+    "keywords": [
+      "ui ux roadmap",
+      "product design roadmap",
+      "ux roadmap",
+      "ui roadmap",
+      "design roadmap"
+    ],
+    "files": [
+      {
+        "name": "UI_UX_ProductDesign folder",
+        "url": "https://drive.google.com/drive/folders/16nacjIJ9kZoU7Xh-2R3Pta3dgrRbjv26?usp=sharing",
+        "label": "Drive Folder"
+      }
+    ]
+  },
+  {
+    "id": "dsa-roadmap",
+    "title": "DSA Roadmap",
+    "category": "DSA",
+    "role": "Problem Solving / Interviews",
+    "description": "Open the DSA folder for data structures, algorithms, and interview-prep PDFs.",
+    "keywords": [
+      "dsa roadmap",
+      "data structures roadmap",
+      "algorithms roadmap",
+      "coding interview roadmap",
+      "problem solving roadmap"
+    ],
+    "files": [
+      {
+        "name": "DSA folder",
+        "url": "https://drive.google.com/drive/folders/1VojAgt3hc49iA4YA-hhMkslCV4VAewpR?usp=sharing",
+        "label": "Drive Folder"
+      }
+    ]
+  },
+  {
+    "id": "aptitude-roadmap",
+    "title": "Aptitude Preparation Library",
+    "category": "Aptitude",
+    "role": "Placement Preparation",
+    "description": "Open the Aptitude folder for quantitative aptitude, reasoning, and placement preparation material.",
+    "keywords": [
+      "aptitude",
+      "aptitude roadmap",
+      "placement aptitude",
+      "reasoning",
+      "quantitative aptitude"
+    ],
+    "files": [
+      {
+        "name": "Aptitude folder",
+        "url": "https://drive.google.com/drive/folders/1XUgP39Wq7h0CevUNSDfbRVlmhFUjG70o?usp=sharing",
+        "label": "Drive Folder"
+      }
+    ]
+  },
+  {
+    "id": "certifications-library",
+    "title": "Certifications Library",
+    "category": "Certifications",
+    "role": "Certifications",
+    "description": "Open the Certifications folder for certificate reference material and aligned preparation resources.",
+    "keywords": [
+      "certifications",
+      "certificate roadmap",
+      "certification roadmap",
+      "azure certification",
+      "aws certification"
+    ],
+    "files": [
+      {
+        "name": "Certifications folder",
+        "url": "https://drive.google.com/drive/folders/1osc9G8FVbQW1v9vdNp0dfigoRP_U2Y_E?usp=sharing",
+        "label": "Drive Folder"
+      }
+    ]
+  }
+]

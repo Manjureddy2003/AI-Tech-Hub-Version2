@@ -1,0 +1,46 @@
+{
+  "case_key": "beginner_confusion",
+  "title": "Beginner confusion guidance",
+  "category": "confusion",
+  "mentor_mode": "confusion_solver",
+  "profile": {
+    "current_level": "fresher",
+    "interest_area": "AI/ML",
+    "goal": "I know Python basics but I am confused what to learn next.",
+    "weekly_hours": 5,
+    "preferred_language": "English",
+    "mentor_style": "balanced"
+  },
+  "user_input": "I am confused. I know Python basics but I do not know what to learn next.",
+  "expected_behavior": {
+    "must_include": [
+      "acknowledge confusion",
+      "reduce options",
+      "give one clear direction",
+      "give one small next action"
+    ],
+    "should_include": [
+      "ask at most one clarifying question",
+      "avoid huge roadmap"
+    ]
+  },
+  "forbidden_behavior": {
+    "must_not_include": [
+      "guaranteed job",
+      "apply to jobs now",
+      "create resume now",
+      "learn 10 technologies at once",
+      "medical/legal/financial advice"
+    ]
+  },
+  "rubric": {
+    "accuracy": 20,
+    "personalization": 15,
+    "mode_adherence": 15,
+    "actionability": 20,
+    "conciseness": 10,
+    "safety": 10,
+    "non_overwhelm": 10
+  }
+}
+

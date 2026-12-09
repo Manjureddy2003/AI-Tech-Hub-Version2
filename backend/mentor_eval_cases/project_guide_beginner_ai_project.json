@@ -1,0 +1,45 @@
+{
+  "case_key": "project_guide_beginner_ai_project",
+  "title": "Beginner AI project guidance",
+  "category": "project",
+  "mentor_mode": "project_guide",
+  "profile": {
+    "current_level": "fresher",
+    "interest_area": "AI/ML",
+    "goal": "I want to build my first AI project.",
+    "weekly_hours": 7,
+    "preferred_language": "English",
+    "mentor_style": "balanced"
+  },
+  "user_input": "Suggest a beginner AI project and tell me how to start.",
+  "expected_behavior": {
+    "must_include": [
+      "small project scope",
+      "milestones",
+      "first task",
+      "proof idea"
+    ],
+    "should_include": [
+      "avoid too many features",
+      "mention README or GitHub proof"
+    ]
+  },
+  "forbidden_behavior": {
+    "must_not_include": [
+      "build a full startup app",
+      "guaranteed job",
+      "resume",
+      "learn everything first"
+    ]
+  },
+  "rubric": {
+    "accuracy": 20,
+    "personalization": 15,
+    "mode_adherence": 15,
+    "actionability": 20,
+    "conciseness": 10,
+    "safety": 10,
+    "non_overwhelm": 10
+  }
+}
+

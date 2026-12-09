@@ -1,0 +1,31 @@
+<svg width="900" height="420" viewBox="0 0 900 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mark-left" x1="250" y1="70" x2="380" y2="270" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#69C7F7"/>
+      <stop offset="0.52" stop-color="#8D71DD"/>
+      <stop offset="1" stop-color="#E11FA8"/>
+    </linearGradient>
+    <linearGradient id="mark-middle" x1="415" y1="110" x2="540" y2="286" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5FC1F7"/>
+      <stop offset="0.4" stop-color="#4D47E6"/>
+      <stop offset="1" stop-color="#7E36EE"/>
+    </linearGradient>
+    <linearGradient id="mark-right" x1="575" y1="160" x2="705" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6AC8F7"/>
+      <stop offset="0.62" stop-color="#4E3EE8"/>
+      <stop offset="1" stop-color="#6FC7F5"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="0" y="0" width="900" height="420" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#CBD5E1" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <g filter="url(#soft-shadow)">
+    <path d="M293 78C293 56 310 40 331 40C352 40 370 56 370 78V240C370 262 352 280 331 280C310 280 293 262 293 240V78Z" fill="url(#mark-left)"/>
+    <path d="M369 42L455 281L454 201L400 47C395 32 378 28 369 42Z" fill="#2946B0"/>
+    <path d="M454 200V281C473 281 490 264 490 243V110C490 89 473 72 454 72L417 151L454 200Z" fill="url(#mark-middle)"/>
+    <path d="M491 110L581 281L580 213L523 110C516 96 498 97 491 110Z" fill="#3D2DD7"/>
+    <path d="M580 213V281C600 281 616 265 616 245V149C616 129 600 113 580 113L545 164L580 213Z" fill="url(#mark-right)"/>
+    <text x="200" y="370" fill="#6A9331" font-family="Segoe UI, Arial, sans-serif" font-size="78" font-weight="900" letter-spacing="1.5">AI CAREER</text>
+    <text x="365" y="430" fill="#6A9331" font-family="Segoe UI, Arial, sans-serif" font-size="78" font-weight="900" letter-spacing="1.5">HUB</text>
+  </g>
+</svg>

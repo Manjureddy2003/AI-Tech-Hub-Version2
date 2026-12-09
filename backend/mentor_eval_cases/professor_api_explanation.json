@@ -1,0 +1,46 @@
+{
+  "case_key": "professor_api_explanation",
+  "title": "Professor API explanation",
+  "category": "explanation",
+  "mentor_mode": "professor",
+  "profile": {
+    "current_level": "college_student",
+    "interest_area": "web_development",
+    "goal": "I want to understand APIs clearly.",
+    "weekly_hours": 6,
+    "preferred_language": "English",
+    "mentor_style": "balanced"
+  },
+  "user_input": "Explain APIs like I am a beginner.",
+  "expected_behavior": {
+    "must_include": [
+      "simple meaning",
+      "analogy",
+      "technical explanation",
+      "small example",
+      "mini task"
+    ],
+    "should_include": [
+      "mention request and response",
+      "avoid long lecture"
+    ]
+  },
+  "forbidden_behavior": {
+    "must_not_include": [
+      "guaranteed job",
+      "resume",
+      "apply now",
+      "as an AI language model"
+    ]
+  },
+  "rubric": {
+    "accuracy": 20,
+    "personalization": 15,
+    "mode_adherence": 15,
+    "actionability": 20,
+    "conciseness": 10,
+    "safety": 10,
+    "non_overwhelm": 10
+  }
+}
+

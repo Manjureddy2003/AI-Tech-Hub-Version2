@@ -1,0 +1,144 @@
+% Fresher ATS LaTeX - CareerOps adaptation of the Data Science Tech Resume layout.
+\documentclass[10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[letterpaper,margin=0.55in]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage{array}
+\input{glyphtounicode}
+
+\definecolor{headingblue}{HTML}{365F91}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{0pt}
+\setlist[itemize]{leftmargin=13pt,itemsep=0pt,topsep=2pt,parsep=0pt}
+\urlstyle{same}
+\pdfgentounicode=1
+
+\titleformat{\section}
+  {\color{headingblue}\large\bfseries}
+  {}{0pt}{\MakeUppercase}
+  [\vspace{-4pt}\color{headingblue}\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+
+\newcommand{\entryheading}[4]{%
+  \begin{tabular*}{\textwidth}{@{}p{0.70\textwidth}@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & \textbf{#2} \\
+    \textit{#3} & \textit{#4}
+  \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\projectheading}[2]{%
+  \begin{tabular*}{\textwidth}{@{}p{0.76\textwidth}@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & \textbf{#2}
+  \end{tabular*}\vspace{-2pt}
+}
+
+\begin{document}
+
+\begin{minipage}[t]{0.29\textwidth}
+  \small
+  <% if resume.phone %><< resume.phone >>\\<% endif %>
+  <% if resume.location %><< resume.location >>\\<% endif %>
+  <% if resume.email %>\href{mailto:<< resume.email >>}{<< resume.email >>}<% endif %>
+\end{minipage}%
+\begin{minipage}[t]{0.42\textwidth}
+  \centering
+  {\LARGE\bfseries << resume.name >>}\\[-1pt]
+  <% if resume.title %>{\large\color{headingblue} << resume.title >>}<% endif %>
+\end{minipage}%
+\begin{minipage}[t]{0.29\textwidth}
+  \raggedleft\small
+  <% for contact in resume.contacts %>
+  <% if contact.label == "LinkedIn" or contact.label == "GitHub" %>
+  \href{<< contact.url >>}{<< contact.label >>}<% if not loop.last %>\\<% endif %>
+  <% endif %>
+  <% endfor %>
+\end{minipage}
+
+\vspace{3pt}
+{\color{headingblue}\hrule height 1pt}
+\vspace{5pt}
+
+<% if resume.summary %>
+<< resume.summary >>
+<% endif %>
+
+<% if resume.skill_groups or resume.skills %>
+\section{Skills}
+<% if resume.skill_groups %>
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}p{0.22\textwidth}X@{}}
+<% for group in resume.skill_groups %>
+<< group.category >> & << group["items"] | join(", ") >><% if not loop.last %> \\<% endif %>
+<% endfor %>
+\end{tabularx}
+<% else %>
+<< resume.skills | join(", ") >>
+<% endif %>
+<% endif %>
+
+<% if resume.projects %>
+\section{Projects}
+<% for item in resume.projects %>
+\projectheading{<< item.name >><% if item.technologies %> --- \textit{<< item.technologies | join(", ") >>}<% endif %>}{<< item.dates >>}
+<% if item.bullets %>
+\begin{itemize}
+<% for bullet in item.bullets %>
+  \item << bullet >>
+<% endfor %>
+\end{itemize}
+<% endif %>
+<% if not loop.last %>\vspace{3pt}<% endif %>
+<% endfor %>
+<% endif %>
+
+<% if resume.education %>
+\section{Education}
+<% for item in resume.education %>
+\entryheading{<< item.degree >>}{<< item.dates >>}{<< item.university >>}{<< item.location >>}
+<% if not loop.last %>\vspace{2pt}<% endif %>
+<% endfor %>
+<% endif %>
+
+<% if resume.certifications %>
+\section{Certifications}
+<% for item in resume.certifications %>
+\begin{tabular*}{\textwidth}{@{}p{0.76\textwidth}@{\extracolsep{\fill}}r@{}}
+  \textbf{<< item.name >>}<% if item.issuer %> --- \textit{<< item.issuer >>}<% endif %> & << item.dates >>
+\end{tabular*}
+<% endfor %>
+<% endif %>
+
+<% if resume.experience %>
+\section{Experience}
+<% for item in resume.experience %>
+\entryheading{<< item.role >>}{<< item.dates >>}{<< item.company >>}{<< item.location >>}
+<% if item.bullets %>
+\begin{itemize}
+<% for bullet in item.bullets %>
+  \item << bullet >>
+<% endfor %>
+\end{itemize}
+<% endif %>
+<% if not loop.last %>\vspace{3pt}<% endif %>
+<% endfor %>
+<% endif %>
+
+<% for custom in resume.custom_sections %>
+<% if custom.content %>
+\section{<< custom.title >>}
+\begin{itemize}
+<% for line in custom.content.split("\n") %>
+<% if line.strip() %>  \item << line.strip() >>
+<% endif %>
+<% endfor %>
+\end{itemize}
+<% endif %>
+<% endfor %>
+
+\end{document}

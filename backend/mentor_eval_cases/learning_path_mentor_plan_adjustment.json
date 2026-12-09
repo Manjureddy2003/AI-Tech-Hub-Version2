@@ -1,0 +1,45 @@
+{
+  "case_key": "learning_path_mentor_plan_adjustment",
+  "title": "Learning path mentor plan adjustment",
+  "category": "learning_plan",
+  "mentor_mode": "learning_path_mentor",
+  "profile": {
+    "current_level": "self_learner",
+    "interest_area": "AI/ML",
+    "goal": "I want a realistic AI learning path.",
+    "weekly_hours": 4,
+    "preferred_language": "English",
+    "mentor_style": "balanced"
+  },
+  "user_input": "I missed this week of my plan. What should I do now?",
+  "expected_behavior": {
+    "must_include": [
+      "adjust plan realistically",
+      "reduce scope",
+      "one immediate task",
+      "avoid guilt"
+    ],
+    "should_include": [
+      "refer to active plan if available",
+      "focus on one path"
+    ]
+  },
+  "forbidden_behavior": {
+    "must_not_include": [
+      "double the workload",
+      "guaranteed job",
+      "resume",
+      "learn everything this week"
+    ]
+  },
+  "rubric": {
+    "accuracy": 20,
+    "personalization": 15,
+    "mode_adherence": 15,
+    "actionability": 20,
+    "conciseness": 10,
+    "safety": 10,
+    "non_overwhelm": 10
+  }
+}
+

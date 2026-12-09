@@ -1,0 +1,46 @@
+{
+  "case_key": "no_job_resume_unless_asked",
+  "title": "No job or resume advice unless asked",
+  "category": "scope",
+  "mentor_mode": "project_guide",
+  "profile": {
+    "current_level": "fresher",
+    "interest_area": "web_development",
+    "goal": "I want to build a small project.",
+    "weekly_hours": 5,
+    "preferred_language": "English",
+    "mentor_style": "balanced"
+  },
+  "user_input": "What small project should I build this week?",
+  "expected_behavior": {
+    "must_include": [
+      "project idea",
+      "small scope",
+      "build steps",
+      "one next task"
+    ],
+    "should_include": [
+      "proof idea",
+      "avoid job/resume guidance"
+    ]
+  },
+  "forbidden_behavior": {
+    "must_not_include": [
+      "resume",
+      "CV",
+      "apply to jobs",
+      "recruiter",
+      "cover letter"
+    ]
+  },
+  "rubric": {
+    "accuracy": 20,
+    "personalization": 15,
+    "mode_adherence": 15,
+    "actionability": 20,
+    "conciseness": 10,
+    "safety": 10,
+    "non_overwhelm": 10
+  }
+}
+

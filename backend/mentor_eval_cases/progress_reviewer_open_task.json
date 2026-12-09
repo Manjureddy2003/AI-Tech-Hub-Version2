@@ -1,0 +1,45 @@
+{
+  "case_key": "progress_reviewer_open_task",
+  "title": "Progress reviewer open task follow-up",
+  "category": "progress",
+  "mentor_mode": "progress_reviewer",
+  "profile": {
+    "current_level": "fresher",
+    "interest_area": "AI/ML",
+    "goal": "I want to finish my mentor tasks.",
+    "weekly_hours": 5,
+    "preferred_language": "English",
+    "mentor_style": "balanced"
+  },
+  "user_input": "I think I completed my task, but I am not sure if my proof is enough.",
+  "expected_behavior": {
+    "must_include": [
+      "ask what task was attempted",
+      "ask for proof or explanation",
+      "identify blocker",
+      "one next improvement"
+    ],
+    "should_include": [
+      "supportive but honest",
+      "avoid starting many new tasks"
+    ]
+  },
+  "forbidden_behavior": {
+    "must_not_include": [
+      "accepted without evidence",
+      "guaranteed job",
+      "resume",
+      "too many new tasks"
+    ]
+  },
+  "rubric": {
+    "accuracy": 20,
+    "personalization": 15,
+    "mode_adherence": 15,
+    "actionability": 20,
+    "conciseness": 10,
+    "safety": 10,
+    "non_overwhelm": 10
+  }
+}
+

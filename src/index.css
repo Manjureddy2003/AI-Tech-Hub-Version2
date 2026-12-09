@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+*::selection {
+  background: rgba(37, 99, 235, 0.18);
+  color: #0f172a;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@keyframes heroFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes heroPulse {
+  0%, 100% {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes heroShimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(220%);
+  }
+}
+
+@keyframes heroProgress {
+  0%, 100% {
+    width: 78%;
+  }
+  50% {
+    width: 92%;
+  }
+}
+
+@keyframes heroProgressLive {
+  0%, 100% {
+    box-shadow: 0 0 0 rgba(59, 130, 246, 0.2);
+    filter: saturate(1);
+  }
+  50% {
+    box-shadow: 0 0 18px rgba(99, 102, 241, 0.28);
+    filter: saturate(1.1);
+  }
+}
+
+@keyframes heroBubble {
+  0%, 100% {
+    transform: translateX(0);
+    box-shadow: 0 18px 36px rgba(96, 165, 250, 0.28);
+  }
+  50% {
+    transform: translateX(-4px);
+    box-shadow: 0 22px 44px rgba(124, 58, 237, 0.26);
+  }
+}
+
+@keyframes heroShellGlow {
+  0%, 100% {
+    box-shadow: 0 30px 70px rgba(15, 23, 42, 0.12);
+  }
+  50% {
+    box-shadow: 0 34px 90px rgba(59, 130, 246, 0.18);
+  }
+}
+
+@keyframes heroPanelScroll {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes heroChatStream {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes heroTyping {
+  0%, 15% {
+    width: 0;
+  }
+  45%, 70% {
+    width: 100%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes heroCaret {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+@keyframes heroDot {
+  0%, 80%, 100% {
+    transform: translateY(0);
+    opacity: 0.45;
+  }
+  40% {
+    transform: translateY(-3px);
+    opacity: 1;
+  }
+}
+
+.hero-demo-float {
+  animation: heroFloat 4.8s ease-in-out infinite;
+}
+
+.hero-demo-pulse {
+  animation: heroPulse 3.8s ease-in-out infinite;
+}
+
+.hero-demo-shimmer {
+  animation: heroShimmer 2.8s linear infinite;
+}
+
+.hero-demo-progress {
+  animation: heroProgress 4.2s ease-in-out infinite;
+}
+
+.hero-demo-progress-live {
+  animation: heroProgressLive 1.9s ease-in-out infinite;
+}
+
+.hero-demo-chat-bubble {
+  animation: heroBubble 4.4s ease-in-out infinite;
+}
+
+.hero-demo-shell {
+  animation: heroShellGlow 5.2s ease-in-out infinite;
+}
+
+.hero-demo-panel {
+  animation: heroPanelScroll 5.6s ease-in-out infinite;
+}
+
+.hero-demo-chat-stream {
+  animation: heroChatStream 5s ease-in-out infinite;
+}
+
+.hero-demo-typing {
+  width: 0;
+  overflow: hidden;
+  animation: heroTyping 4.2s steps(18, end) infinite;
+}
+
+.hero-demo-caret {
+  animation: heroCaret 0.9s step-end infinite;
+}
+
+.hero-demo-dot {
+  animation: heroDot 1.1s ease-in-out infinite;
+}
+
+.hero-demo-delay-2 {
+  animation-delay: 180ms;
+}
+
+.hero-demo-delay-3 {
+  animation-delay: 360ms;
+}

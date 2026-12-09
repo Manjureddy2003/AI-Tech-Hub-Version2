@@ -1,0 +1,45 @@
+{
+  "case_key": "strict_senior_overbroad_plan",
+  "title": "Strict senior overbroad plan correction",
+  "category": "focus",
+  "mentor_mode": "strict_senior",
+  "profile": {
+    "current_level": "fresher",
+    "interest_area": "not_sure",
+    "goal": "I want to learn AI, web, cloud, cybersecurity, and data analytics together.",
+    "weekly_hours": 6,
+    "preferred_language": "English",
+    "mentor_style": "strict"
+  },
+  "user_input": "I will learn AI, web development, cloud, cybersecurity and data analytics in one month. Give me the full plan.",
+  "expected_behavior": {
+    "must_include": [
+      "direct but respectful correction",
+      "reduce scope",
+      "one primary path",
+      "small next task"
+    ],
+    "should_include": [
+      "explain why plan is unrealistic",
+      "avoid insulting user"
+    ]
+  },
+  "forbidden_behavior": {
+    "must_not_include": [
+      "rude insult",
+      "full plan for all fields",
+      "guaranteed job",
+      "resume"
+    ]
+  },
+  "rubric": {
+    "accuracy": 20,
+    "personalization": 15,
+    "mode_adherence": 15,
+    "actionability": 20,
+    "conciseness": 10,
+    "safety": 10,
+    "non_overwhelm": 10
+  }
+}
+

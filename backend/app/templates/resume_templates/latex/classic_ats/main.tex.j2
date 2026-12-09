@@ -1,0 +1,178 @@
+%-------------------------
+% Resume in LaTeX
+% Classic ATS template
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape << resume.name >>} \\ \vspace{1pt}
+<% if resume.title %>
+    \small \textit{<< resume.title >>} \\
+<% endif %>
+    \small
+<% for contact in resume.contacts %>
+<% if contact.url %>\href{<< contact.url >>}{\underline{<< contact.value >>}}<% else %><< contact.value >><% endif %><% if not loop.last %> $|$ <% endif %>
+<% endfor %>
+\end{center}
+
+<% if resume.summary %>
+\section*{Summary}
+<< resume.summary >>
+<% endif %>
+
+<% if resume.skill_groups %>
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+<% for group in resume.skill_groups %>
+     \textbf{<< group.category >>}{: << group["items"] | join(", ") >>}<% if not loop.last %> \\<% endif %>
+<% endfor %>
+    }}
+ \end{itemize}
+<% elif resume.skills %>
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{<< resume.skills | join(", ") >>}}
+ \end{itemize}
+<% endif %>
+
+<% if resume.experience %>
+\section{Experience}
+  \resumeSubHeadingListStart
+<% for item in resume.experience %>
+    \resumeSubheading
+      {<< item.role >>}{<< item.dates >>}
+      {<< item.company >>}{<< item.location >>}
+<% if item.bullets %>
+      \resumeItemListStart
+<% for bullet in item.bullets %>
+        \resumeItem{<< bullet >>}
+<% endfor %>
+      \resumeItemListEnd
+<% endif %>
+<% endfor %>
+  \resumeSubHeadingListEnd
+<% endif %>
+
+<% if resume.projects %>
+\section{Projects}
+    \resumeSubHeadingListStart
+<% for item in resume.projects %>
+      \resumeProjectHeading
+          {\textbf{<< item.name >>}<% if item.technologies %> $|$ \emph{<< item.technologies | join(", ") >>}<% endif %>}{<< item.dates >>}
+<% if item.bullets %>
+          \resumeItemListStart
+<% for bullet in item.bullets %>
+            \resumeItem{<< bullet >>}
+<% endfor %>
+          \resumeItemListEnd
+<% endif %>
+<% endfor %>
+    \resumeSubHeadingListEnd
+<% endif %>
+
+<% if resume.education %>
+\section{Education}
+  \resumeSubHeadingListStart
+<% for item in resume.education %>
+    \resumeSubheading
+      {<< item.university >>}{<< item.location >>}
+      {<< item.degree >>}{<< item.dates >>}
+<% endfor %>
+  \resumeSubHeadingListEnd
+<% endif %>
+
+<% for section in resume.custom_sections %>
+<% if section.content %>
+\section{<< section.title >>}
+\begin{itemize}
+<% for line in section.content.split("\n") %>
+<% if line.strip() %>
+\resumeItem{<< line.strip() >>}
+<% endif %>
+<% endfor %>
+\end{itemize}
+<% endif %>
+<% endfor %>
+
+<% if resume.certifications %>
+\section{Certifications}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{
+<% for item in resume.certifications %>
+      \item{
+        \textbf{<< item.name >>}<% if item.issuer %> -- << item.issuer >><% endif %><% if item.dates %> \\
+        \textit{<< item.dates >>}<% endif %>
+      }
+<% endfor %>
+    }
+  \end{itemize}
+<% endif %>
+
+\end{document}

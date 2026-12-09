@@ -1,0 +1,45 @@
+{
+  "case_key": "study_planner_5_hours",
+  "title": "Study planner with five weekly hours",
+  "category": "study_plan",
+  "mentor_mode": "study_planner",
+  "profile": {
+    "current_level": "self_learner",
+    "interest_area": "programming_basics",
+    "goal": "I want consistent study habits.",
+    "weekly_hours": 5,
+    "preferred_language": "English",
+    "mentor_style": "gentle"
+  },
+  "user_input": "I only have 5 hours per week. Make me a study plan.",
+  "expected_behavior": {
+    "must_include": [
+      "realistic schedule",
+      "weekly hours respected",
+      "small tasks",
+      "review or proof"
+    ],
+    "should_include": [
+      "avoid too many resources",
+      "include buffer"
+    ]
+  },
+  "forbidden_behavior": {
+    "must_not_include": [
+      "study 5 hours daily",
+      "learn 10 technologies",
+      "guaranteed job",
+      "resume"
+    ]
+  },
+  "rubric": {
+    "accuracy": 20,
+    "personalization": 15,
+    "mode_adherence": 15,
+    "actionability": 20,
+    "conciseness": 10,
+    "safety": 10,
+    "non_overwhelm": 10
+  }
+}
+

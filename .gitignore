@@ -1,0 +1,27 @@
+node_modules
+dist
+.env
+.vscode
+.DS_Store
+.vercel
+
+# Python / backend
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+backend/.env
+backend/.generated/
+
+.vercel
+.env*
+!.env.example
+
+# Local data and test artifacts
+*.db
+.pytest_cache/
+.coverage
+.visual-check/*edge-profile-*/
+.visual-check/live-wallet-admin-edge-*/
+.visual-check/*.png
